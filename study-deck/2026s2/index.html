@@ -1,130 +1,199 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UNEMI 2026S2 · Study Deck</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f4f5f6;color:#20272c;font:16px system-ui,sans-serif}
-main{max-width:780px;margin:auto;padding:clamp(18px,5vw,48px) 18px}h1{font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 18px}h2{font-size:1.23rem;line-height:1.45;margin:15px 0;white-space:pre-wrap}
-.controls,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}label{font-weight:600}.controls select{flex:1;min-width:170px}
-button,select,textarea{font:inherit}button,select{border:1px solid #aab7bc;border-radius:7px;padding:8px 12px;min-height:42px;background:white;color:inherit}button:not(:disabled){cursor:pointer}button:disabled{opacity:.45}
-article{margin:18px 0 12px;padding:clamp(16px,4vw,30px);background:white;border:1px solid #d6dfe2;border-radius:12px}
-#meta{margin:0;color:#465a62}#choices{display:grid;gap:8px}#choices label{font-weight:400;border:1px solid #d6dfe2;border-radius:7px;padding:11px;display:flex;gap:10px;align-items:baseline;white-space:pre-wrap;overflow-wrap:anywhere}#choices label:has(:checked){background:#edf7f3;border-color:#4e806c}
-#extra{white-space:pre-wrap;overflow-wrap:anywhere}textarea{width:100%;min-height:70px;margin:5px 0 0;padding:8px;border:1px solid #aab7bc;border-radius:7px;resize:vertical}details{margin-top:17px}summary{cursor:pointer}nav #next{margin-left:auto;background:#245b49;color:#fff;border-color:#245b49}#count{color:#465a62}
-.back{display:inline-block;margin-bottom:12px;color:#245b49;font-weight:600}
-.mode{margin:-10px 0 20px;color:#465a62}
-</style>
-<main>
-<a class="back" href="../">← Study Deck</a>
-<h1>UNEMI 2026S2</h1>
-<p class="mode">92 questions · Self-review without scoring</p>
-<div class="controls">
-<label for="subject">Subject</label>
-<select id="subject"><option value="">All subjects</option></select>
-<button id="shuffle" type="button">Shuffle</button>
-</div>
-<article aria-labelledby="question">
-<p id="meta"></p>
-<h2 id="question" tabindex="-1"></h2>
-<div id="choices"></div>
-<div id="extra"></div>
-<details>
-<summary>Notes</summary>
-<label for="notes">Your notes for this question</label>
-<textarea id="notes"></textarea>
-</details>
-</article>
-<nav aria-label="Questions">
-<button id="previous" type="button">Previous</button>
-<output id="count" aria-live="polite"></output>
-<button id="next" type="button">Next</button>
-</nav>
-</main>
-<script id="bank" type="application/json">[{"subject":"Cátedra Integradora","questions":[{"answer":"a.\nSocial reconstruction\nb.\nTechnological conception\nc.\nCognitive processes\nd.\nAcademic rationalism","choices":[],"media":[],"prompt":"An English course in Milagro is organized around projects in which students investigate pollution in their community and propose solutions in English. Which conception of curriculum guides it?"},{"answer":"a.\nThe parents' opinions are never relevant to curriculum\nb.\nThe responses may not represent the views of all families\nc.\nThe survey must have been written in the wrong language\nd.\nThe results are too detailed to be useful for designers","choices":[],"media":[],"prompt":"A needs analysis relies only on a parent survey answered by 34% of families. What is the main issue with this data?"},{"answer":"a.\nIt is only a list of topics that teachers must memorize\nb.\nIt has its own body of knowledge, principles and research methods\nc.\nIt depends entirely on what each textbook publisher decides\nd.\nIt is an administrative task that requires no theory at all","choices":[],"media":[],"prompt":"Why can curriculum design be considered a field of study in its own right?"},{"answer":"a.\nA want, because it reflects students' personal wishes\nb.\nA lack, because it shows the current level of students\nc.\nA constraint, because it limits the course design\nd.\nA necessity, because it is required in the target situation","choices":[],"media":[],"prompt":"Tourism students must be able to give directions and recommend places to visitors in English for their future jobs. In a needs analysis, how is this classified?"},{"answer":"a.\nContent and sequencing principles\nb.\nEvaluation and accreditation principles\nc.\nFormat and presentation principles\nd.\nMonitoring and assessment principles","choices":[],"media":[],"prompt":"A teacher decides to teach the most frequent and useful vocabulary of English before less common words. Which group of principles guides this decision?"},{"answer":"a.\nMonitoring and assessment principles\nb.\nFormat and presentation principles\nc.\nContent and sequencing principles\nd.\nEnvironment analysis principles","choices":[],"media":[],"prompt":"A teacher regularly checks learners' progress during the course and gives them useful feedback to guide their next steps. Which group of principles is she applying?"},{"answer":"a.\nA product view, where fixed objectives must be followed exactly\nb.\nA process view, where the curriculum develops through teacher inquiry\nc.\nA content view, where the textbook defines the entire course\nd.\nAn administrative view, where only authorities make changes","choices":[],"media":[],"prompt":"A school asks teachers to treat the curriculum as a proposal that they test, reflect on and adjust during the year based on what happens in class. Which view of curriculum development is this?"},{"answer":"a.\nAs necessities, which are required by the target situation\nb.\nAs wants, which reflect learners' preferences and motivation\nc.\nAs lacks, which show students' current language gaps\nd.\nAs constraints, which come from the institution's rules","choices":[],"media":[],"prompt":"In a survey, 70% of students say they would like more English songs and games in class. How should this information be classified?"},{"answer":"a.\nA balance of the four strands of learning opportunities\nb.\nA selection of content according to the teacher's tastes\nc.\nA focus on grammar rules before any communicative activity\nd.\nA sequence based only on the order of the textbook units","choices":[],"media":[],"prompt":"A course gives roughly equal time to meaning-focused input, meaning-focused output, language-focused learning and fluency development. Which idea is the designer applying?"},{"answer":"a.\nTechnological conception\nb.\nAcademic rationalism\nc.\nSelf-actualization\nd.\nSocial reconstruction","choices":[],"media":[],"prompt":"A ministry designs an English program with measurable outcomes, standardized steps and frequent tests to check efficiency. Which conception of curriculum is dominant?"},{"answer":"a.\nAims or goals\nb.\nSingle test items\nc.\nDaily lesson objectives\nd.\nHomework assignments","choices":[],"media":[],"prompt":"In the hierarchy of outcomes, which level is typically the broadest?"},{"answer":"a.\nNo one; evaluations are conducted in complete isolation.\nb.\nTeachers, administrators, students, and sometimes parents or the wider community.\nc.\nOnly students who have already graduated.\nd.\nOnly the textbook publisher.","choices":[],"media":[],"prompt":"Who are typically considered key stakeholders when gaining support for a curriculum evaluation?"},{"answer":"a.\nTo specify, in observable and measurable terms, what learners are expected to know or be able to do.\nb.\nTo describe the physical layout of the classroom.\nc.\nTo replace the need for any curriculum goals.\nd.\nTo list the personal hobbies of the teacher.","choices":[],"media":[],"prompt":"What is the main function of learning objectives within a curriculum?"},{"answer":"a.\nBecause goals must be identical everywhere by law.\nb.\nBecause each institution may adapt broader guidelines to reflect its students' specific needs, resources, and context.\nc.\nBecause national guidelines are optional and can be entirely ignored.\nd.\nBecause only urban schools are allowed to set goals.","choices":[],"media":[],"prompt":"Why might school or district curriculum goals differ slightly from one institution to another, even within the same country?"},{"answer":"a.\nSharing the results with relevant stakeholders and using them to inform curriculum revisions.\nb.\nRepeating the exact same curriculum without any changes, regardless of findings.\nc.\nDeleting all records of the evaluation immediately.\nd.\nPublishing the results only in an unrelated field, unconnected to education.","choices":[],"media":[],"prompt":"After gathering and analyzing evaluation data, what is an appropriate next step?"},{"answer":"a.\nFormative evaluation occurs during implementation to guide ongoing improvements, while summative evaluation occurs at the end to judge overall effectiveness.\nb.\nFormative evaluation only occurs after the course ends.\nc.\nSummative evaluation is used only for kindergarten curricula.\nd.\nThere is no meaningful difference between the two.","choices":[],"media":[],"prompt":"What is the difference between formative and summative curriculum evaluation?"},{"answer":"a.\nGoals apply only to grammar, while objectives apply only to vocabulary.\nb.\nGoals are written by students, while objectives are written by teachers.\nc.\nGoals are broad, long-term statements of intent, while objectives are specific, measurable statements of what learners should achieve.\nd.\nThere is no real difference; the terms are used interchangeably in all contexts.","choices":[],"media":[],"prompt":"What is the main difference between curriculum goals and curriculum objectives?"},{"answer":"a.\nclassify learning objectives according to increasing levels of cognitive complexity.\nb.\nrank schools according to their infrastructure.\nc.\ndetermine the price of textbooks.\nd.\nmeasure students' physical fitness levels.","choices":[],"media":[],"prompt":"Bloom's Revised Taxonomy is commonly used in curriculum design to"},{"answer":"a.\nThey should be kept confidential forever and never influence future planning.\nb.\nThey should be discarded once the report is written.\nc.\nThey should be used to inform decisions about maintaining, revising, or discontinuing parts of the curriculum.\nd.\nThey should only be shared with students, never with teachers or administrators.","choices":[],"media":[],"prompt":"What should ideally happen with the results of a curriculum evaluation?"},{"answer":"a.\nbroad educational aims established at a regional or national level that guide local curriculum decisions.\nb.\nindividual lesson objectives written by each teacher for daily classes.\nc.\na list of textbooks approved for classroom use.\nd.\ninformal suggestions that schools may freely ignore.","choices":[],"media":[],"prompt":"State curriculum goals are best described as"},{"answer":"a.\nAchievement assessment\nb.\nDiagnostic assessment\nc.\nProficiency assessment\nd.\nShort-term assessment","choices":[],"media":[],"prompt":"Which term describes an assessment used to identify a learner's specific strengths and weaknesses before instruction begins?"},{"answer":"a.\nSequencing should be based solely on the alphabetical order of topics.\nb.\nContent should move from simpler to more complex, building on learners' prior knowledge.\nc.\nContent should be randomly ordered to keep learners guessing.\nd.\nAll content should be taught in a single week regardless of difficulty.","choices":[],"media":[],"prompt":"What is a key principle to follow when sequencing content in a language course?"},{"answer":"a.\nBecause content should never be adjusted once the course begins.\nb.\nBecause covering too much content too quickly can overwhelm learners and reduce retention and understanding.\nc.\nBecause pacing has no effect on how well students learn.\nd.\nBecause slower pacing is always worse than faster pacing.","choices":[],"media":[],"prompt":"Why should curriculum designers balance content coverage with the pace of instruction when sequencing units?"},{"answer":"a.\nIt allows teachers to notice real-time evidence of learning and adjust instruction accordingly.\nb.\nIt can only be conducted by external auditors.\nc.\nIt is useful only for assessing classroom furniture arrangement.\nd.\nIt completely replaces the need for any written assessments.","choices":[],"media":[],"prompt":"What is one key benefit of observing learning as an ongoing monitoring technique?"},{"answer":"a.\nTo evaluate only the teacher's punctuality.\nb.\nTo systematically track learners' progress and the effectiveness of instruction as the course unfolds.\nc.\nTo replace all forms of formal assessment.\nd.\nTo determine the final grade of the course without any testing.","choices":[],"media":[],"prompt":"What is the main purpose of monitoring in language curriculum implementation?"},{"answer":"a.\nBecause language use integrates these elements, and balanced attention to all of them supports more effective communicative competence.\nb.\nBecause only grammar matters for language learning; the rest are optional.\nc.\nBecause discourse is unrelated to vocabulary or grammar.\nd.\nBecause functions are only relevant for advanced learners.","choices":[],"media":[],"prompt":"When sequencing content, why is it important to consider vocabulary, grammar, functions, and discourse together?"},{"answer":"a.\nthe grades assigned by teachers at the end of the term.\nb.\na fixed list of vocabulary that must be memorized.\nc.\nthe techniques learners consciously use to help themselves acquire, retain, or use language more effectively.\nd.\nthe physical materials used in the classroom, such as textbooks.","choices":[],"media":[],"prompt":"In language learning, \"strategies\" most accurately refer to"},{"answer":"a.\nhas no connection to the course content at all.\nb.\nmeasures a learner's general language ability regardless of any specific course.\nc.\nis administered only before instruction begins.\nd.\nmeasures how well learners have mastered the specific content taught during a course or unit.","choices":[],"media":[],"prompt":"An achievement assessment is best described as one that"},{"answer":"a.\nrandom topics chosen without any particular order.\nb.\nthe number of students enrolled in each course level.\nc.\nthe physical classrooms where lessons take place.\nd.\nthe incremental stages through which content and skills are organized to build on one another over time.","choices":[],"media":[],"prompt":"In curriculum development, \"units of progression\" refer to"},{"answer":"a.\nAchievement assessment measures general ability, while proficiency assessment measures course content.\nb.\nProficiency assessment measures general language ability independent of any specific course, while achievement assessment measures mastery of a specific course's content.\nc.\nProficiency assessment is always shorter than achievement assessment.\nd.\nThere is no difference between the two types of assessment.","choices":[],"media":[],"prompt":"How does a proficiency assessment differ from an achievement assessment?"},{"answer":"a.\nBecause connecting the EFL curriculum with other subject areas can make learning more meaningful and relevant for students.\nb.\nBecause it focuses solely on memorizing isolated vocabulary lists.\nc.\nBecause it is required only for kindergarten programs.\nd.\nBecause interdisciplinarity eliminates the need to teach English at all.","choices":[],"media":[],"prompt":"Why does the Unit 4 learning outcome emphasize fostering interdisciplinarity during implementation?"},{"answer":"a.\nThey apply only to private institutions, never to public schools.\nb.\nThey provide a consistent framework that helps ensure coherence, appropriate pacing, and alignment with curriculum goals.\nc.\nThey are optional suggestions with no real impact on teaching quality.\nd.\nThey eliminate the need for teachers to consider student needs.","choices":[],"media":[],"prompt":"Why are planning guidelines important when designing annual and unit plans?"},{"answer":"a.\nBecause CLIL students are expected to already be fluent before starting.\nb.\nBecause learners must access complex subject content while still developing their target language proficiency.\nc.\nBecause scaffolding replaces the need to teach any content.\nd.\nBecause scaffolding is required only for mathematics classes.","choices":[],"media":[],"prompt":"When implementing CLIL, why do teachers often need to provide additional language scaffolding?"},{"answer":"a.\nBecause it is only useful for private bilingual schools.\nb.\nBecause it ensures the curriculum is contextualized to learners' real linguistic, social, and educational circumstances in Ecuador.\nc.\nBecause it removes the need to follow any national curriculum guidelines.\nd.\nBecause Ecuadorian students do not need to learn grammar.","choices":[],"media":[],"prompt":"Why is the analysis of students' needs within the Ecuadorian context important when designing an EFL curriculum?"},{"answer":"a.\nIt is only effective for students who are already native speakers.\nb.\nLearners develop language skills while simultaneously engaging with meaningful academic content.\nc.\nIt removes the need to ever assess subject-matter learning.\nd.\nIt guarantees that students will never make language errors.","choices":[],"media":[],"prompt":"What is a commonly cited benefit of using CLIL in EFL instruction?"},{"answer":"a.\nApplying the exact same lesson plan in every country without any modification.\nb.\nUsing only materials imported from other countries with no local adaptation.\nc.\nIgnoring national guidelines completely in favor of personal preference.\nd.\nAdapting instructional design to reflect the specific needs, resources, and realities of the local educational setting.","choices":[],"media":[],"prompt":"What does it mean to design and execute teaching-learning processes \"based on contextualized curricular criteria\"?"}]},{"subject":"Constructo","questions":[{"answer":"a.\n\nd) Having students look up definitions of body parts in a print dictionary.\n\nb.\n\nc) Showing a static 45-minute slide presentation without student interaction. \n\nc.\n\na) Designing dynamic Total Physical Response (TPR) command cards, visual action posters, and floor-grid movement games.\n\nd.\n\n b) Increasing the number of sentence-copying exercises to keep students quiet at their desks.","choices":[],"media":[],"prompt":"A 4th-grade class in Esmeraldas consists of energetic young learners who struggle to sit still during traditional lessons. The objective is learning action verbs and body parts. The available materials are static, dense workbook pages requiring silent copying, which leads to restlessness and off-task behavior.\n\nWhich material design solution best addresses their developmental needs?"},{"answer":"a.\n\nA resource with no connection to students' home lives\n\nb.\n\nA resource that requires parents to complete assignments for students\n\nc.\n\nA homework activity where students teach a family member five English words and record the interaction, with a simple parent signature\n\nd.\n\nA resource that keeps parents uninformed about what students are learning","choices":[],"media":[],"prompt":"51. A teacher in a school in the rural highlands wants to design a resource that encourages parental involvement in students' English learning. Which design choice is most effective?"},{"answer":"a.\n\na) Abandoning listening objectives and focusing exclusively on written multiple-choice grammar tests. \n\nb.\n\n b) Creating teacher-led listening scripts and role-play dialogue cards using local maps and tourism scenarios for live interaction. \n\nc.\n\nc) Ordering students to buy expensive digital listening workbooks to complete independently at home. \n\nd.\n\n d) Reading aloud lists of prepositions of place in isolation without context or visual maps.","choices":[],"media":[],"prompt":"A 1st Bachillerato class needs to develop listening and speaking skills for giving directions and recommendations to tourists. The classroom lacks working speakers, power outlets, or digital screens. The textbook material depends entirely on recorded listening tracks that the teacher cannot play, leaving the class focused strictly on written grammar drills.\n\nWhat is the best material creation strategy?"},{"answer":"a.\n\nDesigning resources that present only traditional gender roles in jobs\n\nb.\n\nDesigning resources that reinforce stereotypes to reflect society as it is\n\nc.\n\nAvoiding the topic of gender entirely\n\nd.\n\nDesigning resources that include diverse examples of people in non-traditional roles and prompt discussion about stereotypes in English","choices":[],"media":[],"prompt":"42. A teacher in a school in the Ecuadorian Amazon is designing a resource about jobs and careers. She wants to challenge gender stereotypes that students may hold. Which design approach is most appropriate?"},{"answer":"a.\n\nDesigning materials with complex written instructions assuming full Spanish literacy\n\nb.\n\nDesigning materials exclusively in English with complex instructions to accelerate learning\n\nc.\n\nDesigning materials with visual instructions, simplified language, and multiple entry points that allow participation at different levels\n\nd.\n\nDesigning materials that require translation into Spanish before any use","choices":[],"media":[],"prompt":"31. An English teacher in a school in Cuenca is designing a resource for a class that includes a recent arrival from Venezuela who is adjusting to a new school and has limited Spanish and English. The teacher wants the material to be accessible and welcoming. Which design principle is most important?"},{"answer":"a.\n\nAbandoning interactive activities entirely\n\nb.\n\nWaiting until the school gets a computer lab\n\nc.\n\nAssigning an online quiz for homework, assuming internet access\n\nd.\n\nDesigning a paper-based \"choose your path\" activity with cards, dice, and task prompts that simulate interactive decision-making","choices":[],"media":[],"prompt":"37. An English teacher in a school in the rural highlands is designing a resource for a class with limited internet and no student devices. She wants to incorporate digital-style interactivity without technology. Which design approach is most realistic?"},{"answer":"a.\n\nA set of short, varied task cards with frequent changes of activity and opportunities for movement\n\nb.\n\nA 40-minute teacher lecture with no interaction\n\nc.\n\nA silent reading assignment with no breaks\n\nd.\n\nA single long worksheet with 30 items to complete silently","choices":[],"media":[],"prompt":"26. An English teacher in a school in Guayaquil is designing a resource for a class that includes a student with ADHD who struggles with long paper-based tasks. Which design feature best supports this student's engagement?"},{"answer":"a.\n\nAbandoning technology entirely and using only the textbook\n\nb.\n\nWaiting until the school installs a full computer lab before designing any digital material\n\nc.\n\nAssigning an online interactive quiz for homework, assuming all students have internet at home\n\nd.\n\nDesigning a teacher-projected interactive presentation where students respond orally and on paper in turns","choices":[],"media":[],"prompt":"10. A teacher in a semi-urban school near Ambato has a projector but no student computers and unreliable internet. She wants to design a digital-style resource for practicing question forms. Which design approach is most realistic and pedagogically sound given these conditions?"},{"answer":"a.\n\nA resource with a silent matching worksheet only\n\nb.\n\nA resource that avoids prepositions because they are difficult\n\nc.\n\nA resource combining clear pictures with a physical activity where students position themselves or objects according to the preposition\n\nd.\n\nA resource with only written definitions of prepositions","choices":[],"media":[],"prompt":"32. A teacher in a school in the coastal region is designing a resource to teach prepositions of place. She wants to support students who learn best through movement. Which material design choice is most appropriate?"},{"answer":"a.\n\nAsking students to compare their family situation with a standard model family\n\nb.\n\nOffering choices of what to share (hobbies, favorite food, future goals) with pair-share options rather than public disclosure\n\nc.\n\nSkipping any personal content and using only textbook characters\n\nd.\n\nRequiring students to present detailed family histories to the whole class","choices":[],"media":[],"prompt":"21. A teacher in a school with a high proportion of students from migrant families is designing an \"all about me\" resource for the first week of class. Some students may feel uncomfortable sharing personal information. Which design approach is most sensitive and appropriate?"}]},{"subject":"English B1.2","questions":[{"answer":"a.\nYou mustn't bring food into the fitness area.\nb.\nYou can bring food into the fitness area.\nc.\nYou should bring food into the fitness area.\nd.\nYou don't have to bring food into the fitness area.","choices":[],"media":[],"prompt":"¿Unit-Topic 2-Subtopic 2-Question 14. Scenario: The gym has a strict, non-negotiable safety rule: no food is allowed in the fitness area. Which sentence correctly expresses this rule?"},{"answer":"a.\nto cook\nb.\ncooking\nc.\ncook\nd.\ncooks","choices":[],"media":[],"prompt":"¿UNIT 2 TOPIC 1: The World's Favourite Superfood Question 1 A student writes: \"I usually _______ dinner at 7:00 PM.\" Which verb form is used to describe this cooking routine?"},{"answer":"a.\nlikes\nb.\nlike more than\nc.\nlike\nd.\nprefer more than","choices":[],"media":[],"prompt":"¿UNIT 2 TOPIC 1: Question 6 \"I prefer rice. I _______ rice more than pasta.\" Which structure correctly compares preferences?"},{"answer":"a.\nHow about\nb.\nWhy don't we\nc.\nWould you like\nd.\nI suggest","choices":[],"media":[],"prompt":"¿UNIT 2 TOPIC 2: Question 19 \"_______ book a table before we go?\" Which structure uses the base verb for an informal suggestion?"},{"answer":"a.\nNo, I hate seafood.\nb.\nSeafood is bad.\nc.\nGive me chicken only.\nd.\nI'm not sure about seafood. I'd prefer chicken instead.","choices":[],"media":[],"prompt":"¿UNIT 2 TOPIC 2: Question 20 Someone suggests eating seafood, but you prefer chicken. Which is the polite refusal?"},{"answer":"a.\nIgnoring opinions and reading only numbers\nb.\nReading only the first sentence\nc.\nNoticing evaluative adjectives, repeated opinions, and recommendations\nd.\nReading every word slowly","choices":[],"media":[],"prompt":"¿UNIT 2 TOPIC 2: Eating Out Question 12 When reading a restaurant review, what helps you identify the main idea?"},{"answer":"a.\nAs a result\nb.\nBecause\nc.\nHowever\nd.\nOn the other hand","choices":[],"media":[],"prompt":"¿Unit-Topic 1-Subtopic 1-Question 3. Scenario: You are writing a film review and need a connected phrase that shows a logical result.\"The film was praised by critics. ___, it won three awards.\" Which connector fits best?"},{"answer":"a.\nAna makes yoga every morning.\nb.\nAna goes yoga every morning.\nc.\nAna plays yoga every morning.\nd.\nAna does yoga every morning.","choices":[],"media":[],"prompt":"¿Unit-Topic 2-Subtopic 1-Question 11. Scenario: Ana wants to say that she practices yoga every morning. Which verb pattern is correct?"},{"answer":"a.\nA passive voice structure\nb.\nA question tag\nc.\nA modal of obligation\nd.\nA comparison using facts and figures","choices":[],"media":[],"prompt":"¿Unit 1-Topic 2-Subtopic 3-Question 18. Scenario: A sports report states: \"Our team scored two goals, while the other team scored one.\" This sentence is an example of:?"},{"answer":"a.\ndoesn't it\nb.\nwon't it\nc.\ndidn't it\nd.\nisn't it","choices":[],"media":[],"prompt":"¿Unit-Topic 2-Subtopic 3-Question 17. Scenario: You want to confirm with a teammate that the match starts at 7 p.m. \"The match starts at 7 p.m., ___?\" Choose the correct question tag.?"}]},{"subject":"English B1.2 Units 3–4","questions":[{"answer":"a.\nHowever\nb.\nAs a result\nc.\nAlthough\nd.\nBecause","choices":[],"media":[],"prompt":"¿UNIT 3 – TOPIC 2-SUBTOPIC 4: Scenario 12 \"Story: The hikers ignored the warning signs. _______, they entered an area with dangerous animals and had to be rescued.\" 12. Which consequence signal word or phrase completes the sentence correctly?"},{"answer":"a.\nSlowly\nb.\nCarefully\nc.\nLoudly\nd.\nPersonally","choices":[],"media":[],"prompt":"¿Unit 4-Topic 2subtopic 1: 3. “_______, I think the hotel is overpriced for what it offers.” Which adverb fits best to introduce a personal judgment?"},{"answer":"a.\nmight\nb.\nmust\nc.\ncould not\nd.\ncan’t","choices":[],"media":[],"prompt":"¿Unit 4-Topic 2: Subtopic 2 — 7. “Every guest mentions the staff are friendly. They _______ receive excellent training.”?"},{"answer":"a.\nThe staff fortunately was very polite.\nb.\nThe staff was fortunately very polite.\nc.\nThe fortunately staff was very polite.\nd.\nFortunately, the staff was very polite.","choices":[],"media":[],"prompt":"¿Unit 4-Topic 2-Subtopic 1 — Adverbs of Attitude 1. Which sentence uses an adverb of attitude correctly?"},{"answer":"a.\nThat’s true\nb.\nI agree\nc.\nFirst\nd.\nIn my opinion","choices":[],"media":[],"prompt":"¿Unit 4 – Topic 1- Subtopic 3: 12. \"______, we visited the ancient ruins. Then we walked through the market.\" Which word functions as signposting for sequencing?"},{"answer":"a.\ngo\nb.\ngot\nc.\nget\nd.\nwent","choices":[],"media":[],"prompt":"¿Unit 4 – Topic 1- Subtopic 1- 2. We ______ lost while exploring the old city of Quito. We had to ask for directions.?"},{"answer":"a.\nstudying the area map\nb.\nas a result, they got lost and night fell\nc.\nthey wanted to walk further\nd.\nbecause of a map","choices":[],"media":[],"prompt":"¿UNIT 3 – TOPIC 2-SUBTOPIC 4: Scenario 11 \"From the same story: 'We took a wrong turn and walked three kilometers in the wrong direction. Night fell and we had no light. We were scared and cold…'\" 11. Which phrase identifies the direct CONSEQUENCE of taking the wrong turn?"},{"answer":"a.\nI recommend to go early in the morning.\nb.\nI recommend you go early in the morning.\nc.\nYou should to go early in the morning.\nd.\nYou should go early in the morning.","choices":[],"media":[],"prompt":"¿UNIT 3 – TOPIC 2-SUBTOPIC 2: Recommendations & Clarifying Information Scenario 4 \"A friend asks you about visiting a national park known for its waterfalls. You want to suggest going early in the morning to avoid crowds.\" 4. Which recommendation structure is grammatically correct?"},{"answer":"a.\nenormous\nb.\nbreathtaking\nc.\nboiling\nd.\nterrifying","choices":[],"media":[],"prompt":"¿UNIT 3 – TOPIC 2-SUBTOPIC 1: Extreme Adjectives Scenario 1 \"When we reached the top of the mountain, the view was more beautiful than any of us had ever seen. It was impossible to describe how amazing it looked.\" 1. Which extreme adjective best replaces \"very beautiful\" in this description?"},{"answer":"a.\nIf they would have checked the forecast, they wouldn't have gone hiking.\nb.\nIf they checked the forecast, they wouldn't have gone hiking.\nc.\nIf they had checked the forecast, they wouldn't have gone hiking.\nd.\nIf they had checked the forecast, they wouldn't go hiking.","choices":[],"media":[],"prompt":"¿UNIT 3 – TOPIC 2-SUBTOPIC 3: Third Conditional Scenario 7 \"They didn't check the weather forecast. They went hiking anyway. A storm caught them by surprise.\" 7. Which third conditional sentence correctly reflects this situation?"}]},{"subject":"General Linguistics","questions":[{"answer":"a.\nA nervous speaker uses a different language system from confident speakers.\nb.\nA correct written answer shows that spoken performance and knowledge coincide.\nc.\nSpeech errors always prove that the learner lacks the relevant grammar rules.\nd.\nSpeech errors can reflect performance conditions despite underlying knowledge.","choices":[],"media":[],"prompt":"A student normally forms accurate English questions but makes mistakes when speaking nervously. Which interpretation fits competence and performance?"},{"answer":"a.\nNasalization creates another phoneme that changes the word's meaning.\nb.\nNasalization results from reversing the vowel and consonant order.\nc.\nNasalization can be a predictable effect of a nearby nasal sound.\nd.\nNasalization must distinguish two meanings in every English word.","choices":[],"media":[],"prompt":"In the English word 'man', the vowel may be nasalized before /n/ without changing the word's meaning. What does this illustrate?"},{"answer":"a.\n\nWord order differences show that some languages cannot express complete ideas.\n\nb.\n\nOnly SVO and VSO exist, and SOV is not a possible language pattern.\n\nc.\n\nSVO is frequent, but SOV, VSO, and other orders are also found across languages.","choices":[],"media":[],"prompt":"A student says, 'All languages must have SVO word order because English does.' What is the best correction based on syntactic universals?"},{"answer":"a.\nAs context-dependent allophones of /p/, differing in aspiration.\nb.\nAs separate phonemes because the amount of released air differs.\nc.\nAs different sounds caused only by the individual speaker rather than their position in the word.\nd.\nAs free variants of /p/ whose occurrence is unrelated to surrounding sounds.","choices":[],"media":[],"prompt":"An English learner notices that the /p/ in 'pin' is pronounced with a stronger burst of air than the /p/ in 'spin', but this difference does not change word meaning. How should these sounds be analyzed?"},{"answer":"a.\nJutes — Kent and the Isle of Wight; Angles — northern and central Britain.\nb.\nSaxons — Kent and the Isle of Wight only; Angles — exclusively southern Britain.\nc.\nJutes — mainly northern and central Britain; Angles — Kent and the Isle of Wight.","choices":[],"media":[],"prompt":"A historian studies the settlement of the Angles, Saxons, and Jutes in Britain. Which pairing agrees with the course material?"},{"answer":"a.\nIn the listener's association between the heard form and its meaning.\nb.\nIn the listener's failure to recognize any sound in the utterance.\nc.\nIn the speaker's production of the physical sounds of the request.\nd.\nIn the movement of sound waves from the speaker to the listener.","choices":[],"media":[],"prompt":"A student hears 'Can I borrow your pen?' but thinks 'borrow' means keeping it permanently. In Saussure's speech circuit, where does the main difficulty arise?"},{"answer":"a.\nAs context-dependent allophones of /p/, differing in aspiration.\nb.\nAs free variants of /p/ whose occurrence is unrelated to surrounding sounds.\nc.\nAs different sounds caused only by the individual speaker rather than their position in the word.\nd.\nAs separate phonemes because the amount of released air differs.","choices":[],"media":[],"prompt":"An English learner notices that the /p/ in 'pin' is pronounced with a stronger burst of air than the /p/ in 'spin', but this difference does not change word meaning. How should these sounds be analyzed?"}]},{"subject":"Methodology","questions":[{"answer":"a.\nReplace reading comprehension with unrelated oral vocabulary drills.\nb.\nEnsure learners know every word before encountering the story.\nc.\nTest accurate decoding without introducing the written passage.\nd.\nActivate relevant knowledge and establish a purpose for reading.","choices":[],"media":[],"prompt":"Before reading a short story about a garden, the teacher asks children to examine its illustrations and discuss what plants need. What is the strongest instructional rationale?"},{"answer":"a.\n\nMeaningful input alone leads to subconscious language acquisition.\n\nb.\n\nRepeated practice and reinforcement help language patterns become habits.\n\nc.\n\nPrior knowledge helps learners connect new expressions with familiar concepts.","choices":[],"media":[],"prompt":"Every morning, a teacher practices the same English greeting with the class and gives encouraging feedback after correct use. What is the central behaviorist principle?"},{"answer":"a.\nTreat the activity as unsuccessful until the child speaks.\nb.\nAllow continued physical responses and let oral production develop when the child is ready.\nc.\nReplace movement with written grammar exercises as soon as the learner is silent.","choices":[],"media":[],"prompt":"6. A shy beginner follows every TPR instruction successfully but does not want to speak. Which decision best reflects the learner's role in TPR?"},{"answer":"a.\nScore errors aloud during the exchange to emphasize formal performance.\nb.\nPause frequently for exact reformulation of every inaccurate utterance.\nc.\nInterrupt each turn to correct all inaccuracies before students continue.\nd.\nAllow the exchange to continue and address selected patterns afterward.","choices":[],"media":[],"prompt":"During a fluency-oriented role-play, learners communicate effectively despite minor grammatical errors. How should the teacher respond?"},{"answer":"a.\nGive partners different shopping needs and let them ask for missing details.\nb.\nAsk learners to repeat the original dialogue with fewer pauses each time.\nc.\nHave pupils underline verb forms in the printed shopping conversation.\nd.\nAsk each child to recite the dialogue individually from memory.","choices":[],"media":[],"prompt":"A class can repeat a shopping dialogue accurately but cannot negotiate an unplanned purchase. Which task would best foster communicative interaction?"},{"answer":"a.\nThe pupils fill fixed gaps using a limited set of supplied words.\nb.\nThe pupils copy a completed story from a visible model text.\nc.\nThe pupils decide the content and wording of their own narratives.\nd.\nThe teacher provides every sentence learners must reproduce.","choices":[],"media":[],"prompt":"Pupils choose pictures and write short original stories after several scaffolded lessons. Which characteristic makes this task free writing?"},{"answer":"a.\nMemorization followed by introducing new content for the first time.\nb.\nInferential comprehension followed by application to a new personal context.\nc.\nLiteral comprehension followed by pronunciation drilling.","choices":[],"media":[],"prompt":"After reading a story, students infer why a character acted in a certain way and then write what they would do in a similar situation. What is the sequence of activity types?"},{"answer":"a.\nForward-facing rows that primarily orient all pupils toward the whiteboard.\nb.\nA circle or U shape that allows participants to see the whole discussion group.\nc.\nPairs of desks facing each other, with pupils oriented toward one partner.\nd.\nClusters of four seats that primarily support conversation within each cluster.","choices":[],"media":[],"prompt":"A teacher plans a whole-class discussion in which every pupil should see the current speaker. Which seating arrangement best meets this specific goal?"},{"answer":"a.\nCopy the sentence containing the largest number of adjectives.\nb.\nRead the text aloud again with attention to word-level stress.\nc.\nUnderline every noun in the first paragraph of the written story.\nd.\nSort pictures into the order supported by the story's events.","choices":[],"media":[],"prompt":"A class reads an illustrated story but can only recall isolated words. Which follow-up task most clearly assesses the sequence of its events?"},{"answer":"a.\nAsk the pupil to memorize a longer sentence without discussing the audience.\nb.\nAsk the pupil to repeat the original invitation until pronunciation is consistent.\nc.\nAsk the pupil to consider the relationship and adapt the invitation appropriately.\nd.\nAsk the pupil to improve sentence stress while keeping the wording unchanged.","choices":[],"media":[],"prompt":"A pupil uses the same direct invitation with a close friend and the school principal. What feedback best develops sociolinguistic competence within CLT?"}]},{"subject":"Mixed Methods","questions":[{"answer":"a.\nThe elimination of qualitative data.\nb.\nConfusion in research results.\nc.\nA deeper, more comprehensive understanding of the research problem.\nd.\nThe use of only one data source.","choices":[],"media":[],"prompt":"What does triangulation in mixed methods research help achieve?"},{"answer":"a.\nInteractive discussions.\nb.\nMultiple-choice and closed-ended questions.\nc.\nStorytelling prompts.\nd.\nOpen-ended questions.","choices":[],"media":[],"prompt":"What type of questions are commonly used in quantitative data collection?"},{"answer":"a.\nIt completely eliminates research bias.\nb.\nIt only uses qualitative data to answer research questions.\nc.\nIt can corroborate findings, increasing research validity.\nd.\nIt reduces the time needed for data collection.","choices":[],"media":[],"prompt":"What is one of the strengths of mixed methods research?"},{"answer":"a.\nIt provides large sample sizes.\nb.\nIt generates numerical data for easy analysis.\nc.\nIt can be difficult to replicate due to its unstructured format.\nd.\nIt focuses only on broad population trends.","choices":[],"media":[],"prompt":"What is one limitation often associated with qualitative research?"},{"answer":"a.\nAvoiding the use of instruments for data collection.\nb.\nFormulating research questions.\nc.\nSelecting appropriate tools like surveys and interview guides.\nd.\nOnly focusing on coding qualitative data.","choices":[],"media":[],"prompt":"What step involves choosing data collection instruments for mixed methods research?"},{"answer":"a.\nTo avoid contacting participants in person.\nb.\nTo focus only on qualitative data.\nc.\nTo ensure different subgroups within a population are proportionally represented.\nd.\nTo choose participants based on availability.","choices":[],"media":[],"prompt":"Why might a researcher use stratified sampling?"},{"answer":"a.\nAllowing participants to make decisions with full knowledge of risks and benefits\nb.\nPreventing participants from withdrawing from the study\nc.\nEnsuring all research is conducted anonymously\nd.\nSimplifying paperwork for the research team","choices":[],"media":[],"prompt":"Which is a function of informed consent?"},{"answer":"a.\nCoercing participants into the study\nb.\nMinimizing risks to participants\nc.\nEnsuring participant confidentiality\nd.\nVoluntary participation","choices":[],"media":[],"prompt":"Which of the following is NOT part of the ethical research foundation?"},{"answer":"a.\nResearchers must follow all participant demands\nb.\nThe patient has unrestricted rights over the research\nc.\nParticipants can impose any condition on the researcher\nd.\nDoctors do not need to inform patients about harmful or useless procedures","choices":[],"media":[],"prompt":"What is one of the limits of informed consent?"}]}]</script>
-<script>
-const bank = JSON.parse(document.querySelector('#bank').textContent);
-const get = id => document.getElementById(id);
-const subject = get('subject');
-const choices = get('choices');
-const notes = get('notes');
-const storageKey = 'study-deck-unemi-2026s2-v1';
-let progress = {};
-try { progress = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
-function save() {
-  try { localStorage.setItem(storageKey, JSON.stringify(progress)); } catch {}
-}
-const entries = bank.flatMap((group, g) => {
-  subject.add(new Option(group.subject, String(g)));
-  return group.questions.map((question, q) => ({
-    ...question, subject: group.subject, group: String(g), key: g + ':' + q,
-  }));
-});
-let deck = entries.slice();
-let index = 0;
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4efe5">
+  <meta name="description" content="Interactive study quizzes with adaptive reinforcement for incorrect answers.">
+  <title>Study Deck · UNEMI 2026S2</title>
+  <link rel="stylesheet" href="../styles.css?v=2026s2">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
 
-function render(focusQuestion = false) {
-  const q = deck[index];
-  get('meta').textContent = q.subject;
-  get('question').textContent = q.prompt;
-  get('count').textContent = (index + 1) + ' / ' + deck.length;
-  get('previous').disabled = index === 0;
-  get('next').disabled = index === deck.length - 1;
-  choices.replaceChildren();
+  <header class="site-header">
+    <button class="brand" id="brandButton" type="button" aria-label="Go to subjects">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Study Deck</span>
+    </button>
+    <div class="header-actions">
+      <button class="icon-button" id="soundButton" type="button" aria-label="Toggle sound" title="Toggle sound">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v6h4l5 4V5L9 9H5Zm12.5 3a3.5 3.5 0 0 0-2-3.15v6.3A3.5 3.5 0 0 0 17.5 12Z"/></svg>
+      </button>
+      <button class="avatar-button" id="resetButton" type="button" title="Reset progress" aria-label="Reset progress">DS</button>
+    </div>
+  </header>
 
-  const matches = [...q.answer.matchAll(/(?:^|\n)([a-z])\.\s*\n?([\s\S]*?)(?=\n[a-z]\.\s|$)/gi)];
-  if (!matches.length && /^(true\s+false|verdadero\s+falso)$/i.test(q.answer)) {
-    for (const option of q.answer.split(/\s+/)) matches.push([option, '', option]);
-  }
-  matches.forEach((match, i) => {
-    const label = document.createElement('label');
-    const field = document.createElement('input');
-    field.type = 'radio';
-    field.name = 'answer';
-    field.checked = progress[q.key]?.answer === i;
-    field.addEventListener('change', () => {
-      (progress[q.key] ??= {}).answer = i;
-      save();
-    });
-    label.append(field, match[2].trim());
-    choices.append(label);
-  });
+  <main id="app" tabindex="-1">
+    <section class="view home-view is-active" id="homeView" aria-labelledby="homeTitle">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> UNEMI</p>
+          <h1 id="homeTitle">Study Deck<br><em>2026S2</em></h1>
+          <p class="hero-text">Practise by subject in Learn or Exam mode. Answers and explanations are based on a study key prepared independently of UNEMI.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="quickStartButton" type="button">
+              Start a mixed quiz
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button class="text-button" id="reviewButton" type="button" disabled>Review mistakes <span id="reviewCount">0</span></button>
+          </div>
+        </div>
 
-  const metadata = [
-    matches.length ? '' : q.answer,
-    ...q.choices.map(options => options.filter(Boolean).join(' / ')),
-    q.media.length ? 'The original question includes media.' : '',
-  ].filter(Boolean);
-  get('extra').textContent = metadata.join('\n');
-  notes.value = progress[q.key]?.notes || '';
-  if (focusQuestion) get('question').focus();
-}
+        <aside class="progress-card reveal delay-one" aria-label="Study progress">
+          <div class="progress-card-top">
+            <span>Overall mastery</span>
+            <span id="masteryPercent">0%</span>
+          </div>
+          <div class="mastery-ring" id="masteryRing" style="--value:0">
+            <div>
+              <strong id="masteredCount">0</strong>
+              <span>mastered</span>
+            </div>
+          </div>
+          <div class="mini-stats">
+            <div><strong id="attemptedCount">0</strong><span>attempted</span></div>
+            <div><strong id="bestStreak">0</strong><span>best streak</span></div>
+          </div>
+          <p class="progress-note" id="progressNote">Your progress is stored on this device.</p>
+        </aside>
+      </div>
 
-function move(delta) {
-  const next = index + delta;
-  if (next < 0 || next >= deck.length) return;
-  index = next;
-  render(true);
-}
+      <section class="subjects-section reveal delay-two" aria-labelledby="subjectsTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> Question bank</p>
+            <h2 id="subjectsTitle">Choose a subject</h2>
+          </div>
+          <p><strong id="totalQuestionCount">92</strong> questions across <strong id="subjectCount">7</strong> subjects</p>
+        </div>
+        <p><a href="../">Back to the original Study Deck</a></p>
+        <div class="subject-grid" id="subjectGrid"></div>
+      </section>
+    </section>
 
-subject.addEventListener('change', () => {
-  deck = subject.value === '' ? entries.slice() : entries.filter(q => q.group === subject.value);
-  index = 0;
-  render();
-});
-get('shuffle').addEventListener('click', () => {
-  for (let i = deck.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [deck[i], deck[j]] = [deck[j], deck[i]];
-  }
-  index = 0;
-  render();
-});
-notes.addEventListener('input', () => {
-  (progress[deck[index].key] ??= {}).notes = notes.value;
-  save();
-});
-get('previous').addEventListener('click', () => move(-1));
-get('next').addEventListener('click', () => move(1));
-render();
-</script>
+    <section class="view quiz-view" id="quizView" aria-labelledby="questionText">
+      <div class="quiz-shell">
+        <div class="quiz-toolbar">
+          <button class="back-button" id="quitQuizButton" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            Subjects
+          </button>
+          <div class="quiz-meta">
+            <span id="quizSubject">Subject</span>
+            <strong id="quizCounter">1 / 10</strong>
+          </div>
+          <div class="streak-pill" title="Current correct-answer streak">
+            <span aria-hidden="true">↗</span><strong id="currentStreak">0</strong>
+          </div>
+        </div>
+        <div class="quiz-progress" aria-label="Quiz progress"><i id="quizProgressBar"></i></div>
+
+        <article class="question-card" id="questionCard">
+          <div class="question-topline">
+            <span class="topic-label" id="topicLabel"></span>
+            <span class="reinforcement-label" id="reinforcementLabel">Reinforcement</span>
+          </div>
+          <p class="question-number" id="questionNumber">Question 1</p>
+          <h2 id="questionText"></h2>
+          <div class="answer-grid" id="answerGrid" role="group" aria-labelledby="questionText"></div>
+          <div class="feedback-panel" id="feedbackPanel" aria-live="polite">
+            <div class="feedback-icon" id="feedbackIcon"></div>
+            <div>
+              <strong id="feedbackTitle"></strong>
+              <p id="feedbackText"></p>
+            </div>
+          </div>
+          <div class="question-footer">
+            <p><kbd>1</kbd>–<kbd>4</kbd> to answer <span>·</span> <kbd>Enter</kbd> to continue</p>
+            <button class="primary-button next-button" id="nextButton" type="button" disabled>
+              Continue
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="view results-view" id="resultsView" aria-labelledby="resultsTitle">
+      <div class="results-card">
+        <div class="results-stamp" id="resultsStamp"><span></span></div>
+        <p class="eyebrow centered"><span></span> Session complete <span></span></p>
+        <h1 id="resultsTitle">Good work.</h1>
+        <p class="results-summary" id="resultsSummary"></p>
+        <div class="result-score-row">
+          <div class="result-score"><strong id="resultPercent">0%</strong><span>first-try score</span></div>
+          <div class="result-stat"><strong id="resultCorrect">0/0</strong><span>correct</span></div>
+          <div class="result-stat"><strong id="resultReinforced">0</strong><span>reinforced</span></div>
+        </div>
+        <div class="results-breakdown" id="resultsBreakdown"></div>
+        <div class="exam-review" id="examReview" hidden></div>
+        <div class="results-actions">
+          <button class="primary-button" id="retryMistakesButton" type="button">Practise mistakes</button>
+          <button class="secondary-button" id="backHomeButton" type="button">Back to subjects</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="setup-dialog" id="setupDialog">
+    <form method="dialog" id="setupForm">
+      <div class="dialog-handle" aria-hidden="true"></div>
+      <div class="dialog-heading">
+        <div>
+          <p class="eyebrow"><span></span> New session</p>
+          <h2 id="setupSubjectName">Subject</h2>
+        </div>
+        <button class="close-button" value="cancel" type="submit" aria-label="Close">×</button>
+      </div>
+      <label class="field-label" for="topicSelect">Topic</label>
+      <div class="select-wrap">
+        <select id="topicSelect" name="topic"></select>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+      </div>
+
+      <fieldset>
+        <legend>Session length</legend>
+        <div class="segmented" id="lengthOptions">
+          <label><input type="radio" name="length" value="10" checked><span>10</span></label>
+          <label><input type="radio" name="length" value="20"><span>20</span></label>
+          <label><input type="radio" name="length" value="all"><span>All</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Study mode</legend>
+        <div class="mode-grid">
+          <label class="mode-option">
+            <input type="radio" name="mode" value="learn" checked>
+            <span><i>↻</i><strong>Learn</strong><small>Instant feedback and spaced retries</small></span>
+          </label>
+          <label class="mode-option">
+            <input type="radio" name="mode" value="exam">
+            <span><i>◎</i><strong>Exam</strong><small>Feedback appears at the end</small></span>
+          </label>
+        </div>
+      </fieldset>
+
+      <button class="primary-button dialog-start" id="startQuizButton" value="default" type="submit">Begin session</button>
+    </form>
+  </dialog>
+
+  <dialog class="confirm-dialog" id="confirmDialog">
+    <form method="dialog">
+      <div class="confirm-icon">!</div>
+      <h2 id="confirmTitle">Leave this session?</h2>
+      <p id="confirmText">Your current quiz progress will be lost.</p>
+      <div>
+        <button class="secondary-button" value="cancel">Stay here</button>
+        <button class="danger-button" id="confirmActionButton" value="confirm">Leave session</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="questions.js"></script>
+  <script src="../app.js?v=2026s2"></script>
+</body>
 </html>

@@ -2,7 +2,7 @@
   'use strict';
 
   const DATA = window.QUIZ_DATA;
-  const STORAGE_KEY = 'study-deck-progress-v1';
+  const STORAGE_KEY = DATA.storageKey || 'study-deck-progress-v1';
   const SUBJECT_STYLES = {
     constructo: { accent: '#16796f', soft: '#d8ebe5', mark: 'CU' },
     english: { accent: '#db654d', soft: '#f6ddd6', mark: 'EN' },
@@ -24,7 +24,7 @@
     quitQuizButton: $('quitQuizButton'), quizSubject: $('quizSubject'), quizCounter: $('quizCounter'), currentStreak: $('currentStreak'), quizProgressBar: $('quizProgressBar'),
     questionCard: $('questionCard'), topicLabel: $('topicLabel'), reinforcementLabel: $('reinforcementLabel'), questionNumber: $('questionNumber'), questionText: $('questionText'), answerGrid: $('answerGrid'),
     feedbackPanel: $('feedbackPanel'), feedbackIcon: $('feedbackIcon'), feedbackTitle: $('feedbackTitle'), feedbackText: $('feedbackText'), nextButton: $('nextButton'),
-    resultsTitle: $('resultsTitle'), resultsSummary: $('resultsSummary'), resultPercent: $('resultPercent'), resultCorrect: $('resultCorrect'), resultReinforced: $('resultReinforced'), resultsBreakdown: $('resultsBreakdown'), retryMistakesButton: $('retryMistakesButton'), backHomeButton: $('backHomeButton'),
+    resultsTitle: $('resultsTitle'), resultsSummary: $('resultsSummary'), resultPercent: $('resultPercent'), resultCorrect: $('resultCorrect'), resultReinforced: $('resultReinforced'), resultsBreakdown: $('resultsBreakdown'), examReview: $('examReview'), retryMistakesButton: $('retryMistakesButton'), backHomeButton: $('backHomeButton'),
     confirmDialog: $('confirmDialog'), confirmTitle: $('confirmTitle'), confirmText: $('confirmText'), confirmActionButton: $('confirmActionButton')
   };
 
@@ -105,7 +105,7 @@
     els.soundButton.classList.toggle('is-muted', !progress.sound);
 
     els.subjectGrid.innerHTML = DATA.subjects.map(subject => {
-      const style = SUBJECT_STYLES[subject.id];
+      const style = subject.style || SUBJECT_STYLES[subject.id];
       const mastery = subjectMastery(subject.id);
       const attemptedSubject = questionsForSubject(subject.id).filter(q => questionStats(q.id).attempts > 0).length;
       return `
@@ -230,7 +230,8 @@
 
   function makePresentation(question) {
     const options = shuffle(question.options.map((text, originalIndex) => ({ text, originalIndex })));
-    return { options, correctPresentationIndex: options.findIndex(o => o.originalIndex === question.answerIndex) };
+    const acceptedIndices = [question.answerIndex, ...(question.additionalAnswerIndices || [])];
+    return { options, acceptedIndices };
   }
 
   function chooseAnswer(presentationIndex) {
@@ -239,7 +240,8 @@
     session.selectedPresentationIndex = presentationIndex;
     const item = session.plan[session.cursor];
     const q = item.question;
-    const isCorrect = presentationIndex === session.presentation.correctPresentationIndex;
+    const { options, acceptedIndices } = session.presentation;
+    const isCorrect = acceptedIndices.includes(options[presentationIndex].originalIndex);
     const buttons = [...els.answerGrid.querySelectorAll('.answer-button')];
     buttons.forEach((button, index) => {
       button.disabled = true;
@@ -264,7 +266,9 @@
       return;
     }
 
-    buttons[session.presentation.correctPresentationIndex].classList.add('is-correct');
+    buttons.forEach((button, index) => {
+      if (acceptedIndices.includes(options[index].originalIndex)) button.classList.add('is-correct');
+    });
     if (!isCorrect) {
       buttons[presentationIndex].classList.add('is-wrong');
       els.questionCard.classList.add('is-wrong');
@@ -369,12 +373,33 @@
       const value = Math.round(score.correct / score.total * 100);
       return `<div class="breakdown-row"><span title="${escapeAttr(topic)}">${escapeHtml(shortTopic(topic))}</span><span class="breakdown-bar"><i style="--score:${value}%"></i></span><strong>${value}%</strong></div>`;
     }).join('');
+    if (els.examReview) renderExamReview();
 
     const subjectId = session.subjectId;
     session.resultMistakes = remainingMistakes;
     session.resultSubjectId = subjectId;
     switchView('results');
     renderHome();
+  }
+
+  function renderExamReview() {
+    els.examReview.hidden = session.examAnswers.length === 0;
+    if (els.examReview.hidden) {
+      els.examReview.replaceChildren();
+      return;
+    }
+
+    els.examReview.innerHTML = '<h2>Answer review</h2>' + session.examAnswers.map(({ item, isCorrect, selected }, index) => {
+      const q = item.question;
+      const accepted = [q.answerIndex, ...(q.additionalAnswerIndices || [])].map(i => q.options[i]);
+      return `
+        <details>
+          <summary>${index + 1}. ${escapeHtml(q.question)} <strong>${isCorrect ? 'Correct' : 'Incorrect'}</strong></summary>
+          <p><strong>Your answer:</strong> ${escapeHtml(selected)}</p>
+          <p><strong>${accepted.length === 1 ? 'Correct answer' : 'Accepted answers'}:</strong> ${accepted.map(escapeHtml).join('<br>')}</p>
+          <p>${escapeHtml(q.explanation)}</p>
+        </details>`;
+    }).join('');
   }
 
   function retrySessionMistakes() {
@@ -470,8 +495,9 @@
 
   document.addEventListener('keydown', event => {
     if (!els.quizView.classList.contains('is-active') || !session) return;
-    if (!session.answered && ['1', '2', '3', '4'].includes(event.key)) {
-      chooseAnswer(Number(event.key) - 1);
+    const optionIndex = Number(event.key) - 1;
+    if (!session.answered && /^[1-9]$/.test(event.key) && session.presentation.options[optionIndex]) {
+      chooseAnswer(optionIndex);
     } else if (session.answered && event.key === 'Enter') {
       event.preventDefault();
       nextQuestion();
