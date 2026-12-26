@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>3D walkthrough</title>
+<style>
+body{margin:0;background:#1f2c25;color:#fff7e6;font:16px system-ui;min-height:100dvh;display:grid;place-items:center;text-align:center}
+main{padding:28px;max-width:340px}h1{font:normal 36px Georgia,serif;margin-bottom:14px}p{line-height:1.5;color:#e4dac5}progress{accent-color:#edc181;width:100%;height:6px}button{padding:12px 25px;border:none;border-radius:24px;background:#f8ebd1;color:#1f2c25;font:inherit}
+</style>
+<main><h1>3D walkthrough</h1><p id="status" role="status">Opening your walkthrough…</p><progress id="bar"></progress><button hidden onclick="location.reload()">Retry</button></main>
+<script>
+(async()=>{
+ const msg=document.querySelector('#status'),bar=document.querySelector('#bar');
+ const key=location.hash.slice(1);
+ if(!/^[\w-]{43}$/.test(key)){
+  msg.textContent="Use the complete link or scan the original QR code to open this walkthrough.";bar.hidden=true;return;
+ }
+ try{
+  const bytes=Uint8Array.from(atob(key.replace(/-/g,'+').replace(/_/g,'/')+'='),c=>c.charCodeAt(0));
+  const k=await crypto.subtle.importKey('raw',bytes,'AES-GCM',false,['decrypt']);
+  const res=await fetch('scene.bin');
+  if(!res.ok) throw Error();
+  const data=new Uint8Array(await res.arrayBuffer());
+  msg.textContent='Preparing the 3D scene…';
+  const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12)},k,data.subarray(12));
+  const html=new TextDecoder().decode(plain);
+  document.open();document.write(html);document.close();
+ }catch{
+  msg.textContent='Check your connection and make sure you opened the complete link.';bar.hidden=true;document.querySelector('button').hidden=false;
+ }
+})();
+</script>
+</html>
